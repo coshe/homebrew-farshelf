@@ -1,6 +1,6 @@
 cask "farshelf" do
-  version "1.0.1"
-  sha256 "fb59bf5e03267aa7b66c738846b49e61feb637e23730f0dbc3fbd3fac0f055cb"
+  version "1.0.2"
+  sha256 "4ddb94ae056214566259f06793859684f10d771254cd4227471443413ddb68b5"
 
   url "https://github.com/coshe/farshelf/releases/download/macos-v#{version}/FarShelf-#{version}-universal.dmg"
   name "FarShelf"
@@ -13,7 +13,7 @@ cask "farshelf" do
     strategy :github_releases
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "FarShelf.app"
 
